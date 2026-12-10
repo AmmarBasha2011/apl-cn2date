@@ -3,7 +3,7 @@
  "package": "cn2date",
  "version": "1.0.0",
  "title": "مكتبة cn2date للغة APL",
- "description": "مكتبة cn2date للغة APL. كلمات عربية للغة APL تلف حزمة cn2date.",
+ "description": "تحويل التواريخ الصينية المكتوبة إلى تواريخ بأسماء عربية: الفروق بين التواريخ والأسبوع الماضي.",
  "entry": "cn2date_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
