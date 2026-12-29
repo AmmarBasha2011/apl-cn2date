@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة cn2date للغة APL
 
 مكتبة cn2date للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `cn2date`.
